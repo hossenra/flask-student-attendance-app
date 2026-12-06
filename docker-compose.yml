@@ -31,7 +31,7 @@ services:
     environment:
       DB_HOST: db
       DB_USER: root
-      DB_PASSWORD: root123
+      DB_PASSWORD: root
       DB_NAME: attendance_db
 
 
